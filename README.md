@@ -52,3 +52,49 @@ Access the web application at `http://localhost:3000` and API docs at `http://lo
 ```bash
 backend\.venv\Scripts\python.exe -m pytest tests -v
 ```
+
+
+!IMPORTANT 
+MY .env CREDINCIALS --> IS HERE 
+
+
+APP_NAME="Autonomous AI Digital Marketing Strategist"
+APP_ENV=development
+DEBUG=true
+API_V1_PREFIX=/api
+
+
+JWT_SECRET_KEY=change-this-in-production-use-at-least-32-random-characters
+JWT_ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=1440
+
+DATABASE_URL=sqlite:///./backend/marketing_strategist.db
+
+CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+
+DEFAULT_AI_PROVIDER=gemini
+
+GEMINI_API_KEY=AQ.Ab8RN6IuYYwplFGY-cjEWAJOEaTk6vOj8nskmQMWD0BwF66jqg
+GEMINI_MODEL=gemini-3.7-flash
+
+ANTHROPIC_API_KEY=
+ANTHROPIC_MODEL=claude-sonnet-4-20250514
+
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4o-mini
+
+SEO_PROVIDER=
+SEO_API_KEY=
+
+CRAWL_TIMEOUT_SECONDS=15
+CRAWL_MAX_PAGES=6
+CRAWL_MAX_BYTES=2097152
+CRAWL_USER_AGENT="AutonomousMarketingStrategistBot/1.0 (+https://example.com/bot)"
+ENABLE_PLAYWRIGHT=false
+
+RATE_LIMIT_REQUESTS_PER_MINUTE=60
+RATE_LIMIT_AI_PER_MINUTE=20
+
+REPORTS_DIR=./backend/generated_reports
+
+VITE_API_BASE_URL=http://localhost:8000
