@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite databases & generated PDF reports
+*.db
+*.sqlite
+*.sqlite3
+generated_reports/
+
+# Frontend / Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Logs & OS / Editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
